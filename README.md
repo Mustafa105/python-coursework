@@ -1,6 +1,6 @@
-# Python Lab (Master's coursework)
+# Python Lab: Introduction to Coding and Data Management
 
-My exercises from the Python Lab course in my Master's at Università degli Studi di Milano
+My exercises from the elective "Lab: Introduction to Coding and Data Management" in my Master's at Università degli Studi di Milano
 (2026). It goes from the basics to NumPy, plots and a small finance exercise.
 
 All the code is in [`python_lab.py`](python_lab.py), one section per lecture.
